@@ -3,7 +3,7 @@ public:
     vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& op) {
         
         int i=0;
-        map<int,int>mp;
+        unordered_map<int,int>mp;
         for(int j=0;j<nums.size();j++){
             mp[nums[j]]=j;
         }
